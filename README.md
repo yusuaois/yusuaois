@@ -63,18 +63,17 @@
 ### ⚙️ &nbsp;GitHub Analytics
 
 <p align="center">
-<a href="https://space.bilibili.com/37213096">
+<!-- <a href="https://space.bilibili.com/37213096"> -->
   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=yusuaois&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=yusuaois&layout=compact&langs_count=8&theme=tokyonight"/>
-</a>
+<!-- </a> -->
 </p>
 
 ### 🤝🏻 &nbsp;Connect with Me
 
 <p align="center">
-<a href="https://space.bilibili.com/37213096"><img src="https://img.shields.io/badge/-BiliBili.com-3423A6?style=flat&logo=BiliBili&logoColor=white"/></a>
-<a href="mailto:yusuaois@outlook.com"><img src="https://img.shields.io/badge/-yusuaois@outlook.com-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
-<a href="https://github.com/yusuaois"><img src="https://img.shields.io/badge/-yusuaois-181717?style=flat&logo=GitHub&logoColor=white"/></a>
+<a href="mailto:yusuaois@gmail.com"><img src="https://img.shields.io/badge/-yusuaois@gmail.com-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
+<!-- <a href="https://github.com/yusuaois"><img src="https://img.shields.io/badge/-yusuaois-181717?style=flat&logo=GitHub&logoColor=white"/></a> -->
 </p>
 
 ### 📖 &nbsp;Visitors
