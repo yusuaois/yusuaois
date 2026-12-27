@@ -4,9 +4,9 @@
    <div style="display: flex; align-items: center;">
    <img src="./assets/Hand%20Wave.gif" width='40' align="left"/>
    <span style="line-height: 40px;">
-   Hey there! I'm AnchialC
+   Hey there! I'm yusuaois
    </span>
-   <img src="https://readme-typing-svg.herokuapp.com?font=Segoe+Script&center=true&lines=AnchialC." align="right"/>
+   <img src="https://readme-typing-svg.herokuapp.com?font=Segoe+Script&center=true&lines=yusuaois." align="right"/>
   </div>
 </h2>
 
