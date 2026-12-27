@@ -1,4 +1,4 @@
-![头像](assets/头像.jpg)
+<!-- ![头像](assets/头像.jpg) -->
 
 <h2>
    <div style="display: flex; align-items: center;">
@@ -51,12 +51,12 @@
 ![Markdown](https://img.shields.io/badge/-Markdown-05122A?style=flat&logo=markdown)&nbsp;
 ![Unreal Engine](https://img.shields.io/badge/-Unreal%20Engine-05122A?style=flat&logo=unreal-engine&logoColor=000000)&nbsp;
 ![Unity](https://img.shields.io/badge/-Unity-05122A?style=flat&logo=unity&logoColor=000000)&nbsp;
-![Blender](https://img.shields.io/badge/-Blender-05122A?style=flat&logo=blender&logoColor=DC382D)&nbsp;\
+<!-- ![Blender](https://img.shields.io/badge/-Blender-05122A?style=flat&logo=blender&logoColor=DC382D)&nbsp;\
 ![Illustrator](https://img.shields.io/badge/-Illustrator-05122A?style=flat&logo=adobe-illustrator)
 ![Photoshop](https://img.shields.io/badge/-Photoshop-05122A?style=flat&logo=adobe-photoshop)&nbsp;
 ![Premiere Pro](https://img.shields.io/badge/-Premiere%20Pro-05122A?style=flat&logo=adobe-premiere-pro)&nbsp;
 ![After Effects](https://img.shields.io/badge/-After%20Effects-05122A?style=flat&logo=adobe-after-effects)
-![Audition](https://img.shields.io/badge/-Audition-05122A?style=flat&logo=adobe-audition)
+![Audition](https://img.shields.io/badge/-Audition-05122A?style=flat&logo=adobe-audition) -->
 
 <!-- ![InDesign](https://img.shields.io/badge/-InDesign-05122A?style=flat&logo=adobe-indesign) -->
 
